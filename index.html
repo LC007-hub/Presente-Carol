@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carol, tens um presente</title>
+  <meta name="description" content="Abre quando estiveres pronta.">
+  <meta property="og:title" content="Carol, tens um presente">
+  <meta property="og:description" content="Abre quando estiveres pronta.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fff7e6">
+  <link rel="icon" href="imagens/icone.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- 1. Surpresa -->
+  <main class="surpresa" id="surpresa">
+    <h1>Parabéns, Carol!</h1>
+    <div class="presente quadrados">
+      <img src="imagens/xadrez.svg" alt="">
+      <img src="imagens/leque.svg" alt="">
+      <img src="imagens/flor.svg" alt="">
+      <img src="imagens/arcos.svg" alt="">
+      <img class="laco" src="imagens/laco.svg" alt="">
+    </div>
+    <button class="botao" id="abrir" type="button">Abrir a surpresa</button>
+  </main>
+
+  <!-- 2. Voucher -->
+  <main class="voucher" id="voucher" hidden>
+
+    <section class="seccao abertura">
+      <div>
+        <h1 id="titulo" tabindex="-1">Vais criar o teu próprio anel</h1>
+        <p>O nosso presente é um workshop no Porto para fazeres um anel com a técnica de fundição em areia. Fazes o molde em areia, o metal derretido entra lá dentro e, quando arrefece, nasce um anel feito por ti.</p>
+      </div>
+      <img src="imagens/anel.svg" width="400" height="520" alt="Ilustração de um anel com uma pedra vermelha">
+    </section>
+
+    <dl class="faixas">
+      <div>
+        <dt>O quê</dt>
+        <dd>Workshop para fazer um anel em fundição em&nbsp;areia</dd>
+      </div>
+      <div>
+        <dt>Para quem</dt>
+        <dd>Só para ti</dd>
+      </div>
+      <div>
+        <dt>Duração</dt>
+        <dd>2 horas</dd>
+      </div>
+      <div>
+        <dt>Onde</dt>
+        <dd>Jewellery Experience</dd>
+        <dd class="morada">
+          Rua de Miguel Bombarda 285, Loja 09, CC Bombarda, Porto
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Jewellery+Experience+Rua+de+Miguel+Bombarda+285+Porto" target="_blank" rel="noopener">Ver no mapa</a>
+        </dd>
+      </div>
+    </dl>
+
+    <section class="seccao escolher">
+      <div>
+        <h2>Só tens de escolher o dia</h2>
+        <p>Diz-nos qual destas datas te dá mais jeito. Do resto tratamos nós: marcamos tudo e o workshop já está oferecido.</p>
+      </div>
+
+      <div class="datas quadrados" id="datas" role="radiogroup" aria-label="Datas disponíveis"></div>
+
+      <div aria-live="polite">
+        <p class="escolha" id="escolha">Toca numa data para a escolheres.</p>
+        <div class="botoes" id="enviar" hidden>
+          <a class="botao" id="whatsapp" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          <button class="botao botao-leve" id="copiar" type="button">Copiar mensagem</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <template id="modelo-data">
+    <label class="data">
+      <input type="radio" name="data">
+      <span class="semana"></span>
+      <strong class="dia"></strong>
+      <span class="hora"></span>
+    </label>
+  </template>
+
+</body>
+</html>

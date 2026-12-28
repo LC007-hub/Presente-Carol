@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520">
+  <clipPath id="pedra"><path d="M130 70H270L316 132L200 262L84 132Z"/></clipPath>
+  <path fill="#007a4d" d="M0 200A200 200 0 0 1 400 200V520H0Z"/>
+  <circle cx="200" cy="335" r="118" fill="none" stroke="#ffdd00" stroke-width="42"/>
+  <path fill="#f4574b" d="M130 70H270L316 132L200 262L84 132Z"/>
+  <circle cx="200" cy="335" r="118" fill="none" stroke="#2b0a10" stroke-width="42" clip-path="url(#pedra)"/>
+  <path fill="none" stroke="#fff7e6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" d="M130 70H270L316 132L200 262L84 132ZM84 132H316M130 70L160 132L200 70L240 132L270 70M160 132L200 262L240 132"/>
+</svg>
